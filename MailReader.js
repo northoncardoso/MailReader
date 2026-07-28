@@ -1,8 +1,8 @@
 
 // INSIRA AQUI A SUA CHAVE DE API DO GOOGLE AI STUDIO
-// IMPORTANTE: regenere sua chave antiga, pois foi exposta anteriormente no chat.
+
 var GEMINI_API_KEY = "SUA_CHAVE_DE_API_AQUI"; // substitua pela sua chave real
-var MODELO = "gemini-3.5-flash"; // modelo estável (GA) atual — gemini-1.5-flash foi descontinuado pelo Google
+var MODELO = "gemini-3.5-flash";
 var LOTE_MAX_EMAILS = 10;        // quantos .eml agrupar por chamada à IA
 var LIMITE_TEMPO_MS = 5 * 60 * 1000; // margem de segurança (5 min) antes do limite de 6 min
 var MAX_TENTATIVAS_IA = 3;       // quantas vezes tentar de novo em caso de erro 503/429
